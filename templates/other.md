@@ -35,3 +35,4 @@
 [Dune Exposures - Dune photobook DEGU](https://www.youtube.com/watch?v=Tjpq3Y-aE9Q)
 [Atlas cheat sheets](https://atlas.cern/Resources/Cheat-sheets)
 [LHC p collisions](https://www.lhc-closer.es/taking_a_closer_look_at_lhc/0.lhc_p_collisions)
+[Ibanez RG421EX Black](https://kytary.cz/ibanez-rg421ex-black/HN153968/?utm_source=google&utm_medium=cpc&utm_campaign=(CZ)%20Performance%20Max%20-%20cin&utm_id=21027984378&gad_source=1&gad_campaignid=21038122210&gbraid=0AAAAAD-NpS0YhCtFzF1Le7QLpFZXDcM_H&gclid=Cj0KCQiA85jZBhCrARIsAE592k_pX6NSNsUjZxOG0EoyaiF6gO6EtW1lrBP-BoVZF2g4pyy7ipFn6LsaAp1dEALw_wcB)
